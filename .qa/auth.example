@@ -1,0 +1,18 @@
+# Auth template: written by the CLI from .qa/access.md. Do not edit it by hand.
+# Copy this file to `.qa/auth` in the main checkout and fill in each value. `.qa/auth` is git-ignored.
+# Lines are KEY=value, read literally: no quotes, and an empty value counts as missing.
+
+# acc_local-admin (Role Admin, user admin@practicesoftwaretesting.com): password; from: Publicly documented Toolshop practice account (README Seeded state and test accounts)
+LOCAL_ADMIN_PASSWORD=
+
+# acc_local-observer (no Role, user customer2@practicesoftwaretesting.com): password; from: Publicly documented Toolshop practice account (README Seeded state and test accounts)
+LOCAL_OBSERVER_PASSWORD=
+
+# acc_local-user (Role User, user customer@practicesoftwaretesting.com): password; from: Publicly documented Toolshop practice account (README Seeded state and test accounts)
+LOCAL_USER_PASSWORD=
+
+# acc_public-admin (Role Admin, user admin@practicesoftwaretesting.com): password; from: Publicly documented Toolshop practice account (README Seeded state and test accounts)
+PUBLIC_ADMIN_PASSWORD=
+
+# acc_public-user (Role User, user customer@practicesoftwaretesting.com): password; from: Publicly documented Toolshop practice account (README Seeded state and test accounts)
+PUBLIC_USER_PASSWORD=
